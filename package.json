@@ -1,0 +1,58 @@
+{
+  "name": "macbook-kernel",
+  "version": "1.0.0",
+  "description": "A macOS desktop experience simulation built with Svelte - Portfolio Website",
+  "author": "Esra Kelleci <esra@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/esrakelleci/Portfolio.git"
+  },
+  "homepage": "https://github.com/esrakelleci/Portfolio",
+  "keywords": [
+    "macos",
+    "portfolio",
+    "svelte",
+    "desktop-simulation",
+    "web-app"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview",
+    "check": "svelte-check --tsconfig ./tsconfig.json"
+  },
+  "devDependencies": {
+    "@iconify-json/gg": "^1.2.1",
+    "@iconify-json/ic": "^1.2.1",
+    "@iconify-json/icon-park-outline": "^1.2.1",
+    "@iconify-json/iconamoon": "^1.2.1",
+    "@iconify-json/majesticons": "^1.2.1",
+    "@iconify-json/mdi": "^1.2.1",
+    "@iconify-json/pepicons": "^1.2.0",
+    "@iconify-json/ph": "^1.2.1",
+    "@iconify-json/uil": "^1.2.1",
+    "@sveltejs/vite-plugin-svelte": "4.0.0",
+    "browserslist": "^4.24.2",
+    "lightningcss": "^1.27.0",
+    "prettier-plugin-svelte": "^3.4.0",
+    "svelte": "5.34.8",
+    "svelte-check": "^4.0.5",
+    "typescript": "^5.6.3",
+    "vite": "5.4.10",
+    "vite-imagetools": "^7.0.4",
+    "vite-plugin-pwa": "^0.20.5",
+    "workbox-window": "^7.3.0"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.1.0",
+    "@neodrag/core": "3.0.0-next.3",
+    "@neodrag/svelte": "3.0.0-next.3",
+    "@supabase/supabase-js": "^2.56.0",
+    "date-fns": "^4.1.0",
+    "popmotion": "^11.0.5",
+    "unplugin-icons": "^0.19.3"
+  },
+  "packageManager": "pnpm@10.12.3"
+}

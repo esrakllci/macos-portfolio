@@ -1,0 +1,76 @@
+Esra KELLECİ
+Frontend Developer
+
+Email: esrakellecii@gmail.com
+Phone: +90 538 914 74 50
+Location: İstanbul, Türkiye
+Medium: medium.com/@esrakelleci
+LinkedIn: linkedin.com/in/esra-kellecii
+GitHub: github.com/esrakllci
+
+---
+
+ABOUT ME
+I am Esra Kelleci, a Frontend Developer passionate about building modern, scalable, and user-friendly web applications using cutting-edge technologies.
+I have hands-on experience in developing B2B platforms, management panels, and e-commerce solutions.
+My goal is to continuously improve myself in software development and contribute to innovative projects that focus on user experience.
+
+---
+
+TECH SKILLS
+Frontend: HTML, CSS, JavaScript, TypeScript
+Frameworks & Libraries: React.js, Next.js, Svelte, SvelteKit
+Styling: Tailwind CSS, Bootstrap, MUI, SASS, LESS
+Tools: Postman, Figma
+Design: UI & UX Design
+
+---
+
+PROFESSIONAL EXPERIENCE
+
+Ziyarem Yazılım Elektronik Ticaret A.Ş. | Frontend Developer
+May 2023 – Present | İstanbul, Türkiye
+
+• Developed management, sales, and company panels, along with the website's front end for a B2B startup
+• Built responsive and user-friendly interfaces using Svelte, React, Next.js, TypeScript, and Tailwind
+• Contributed to all project stages from design to deployment
+• Integrated RESTful APIs, optimized performance, and debugged issues
+• Collaborated with cross-functional teams to align technical solutions with business needs
+
+Projects:
+- https://firma.dahaiyiyim.com/
+- https://magaza.dahaiyiyim.com/
+- https://basvuru.dahaiyiyim.com
+- https://panel.dahaiyiyim.com/
+- https://dahaiyiyim.com/
+- https://toptaniyiyim.com
+
+Demirtaş Sistem | Frontend Developer
+May 2022 – May 2023 | İstanbul, Türkiye
+
+• Started as a software intern and continued as a Frontend Developer
+• Participated in various web projects using React.js and Next.js
+• Developed user-friendly and performance-oriented interfaces
+• Provided technical support for customer requests
+• Worked on database management systems and performed database queries
+
+Projects:
+- https://academy.asinbc.com/
+- https://www.avsedanurdemir.com/
+
+---
+
+EDUCATION
+
+Management Information Systems
+Anadolu University
+September 2023 – June 2027
+
+Computer Programming
+Atatürk University
+September 2020 – June 2022
+
+Information Technologies
+Gultepe Anatolian Technical High School
+September 2011 – June 2015 | İstanbul  
+

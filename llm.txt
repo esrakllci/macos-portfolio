@@ -1,0 +1,119 @@
+# Esra Kelleci - Frontend Developer Portfolio
+
+## Project Overview
+This is a macOS desktop simulator portfolio website built with Svelte 5. It provides an interactive macOS experience in the browser, showcasing professional work, projects, and content through an authentic macOS interface.
+
+## Technical Stack
+- Framework: Svelte 5 with Runes
+- Build Tool: Vite 5.4.10
+- Language: TypeScript 5.6.3
+- Styling: Modern CSS with custom properties
+- Animations: Popmotion
+- Icons: Unplugin Icons with Iconify
+- Package Manager: PNPM
+- Drag & Drop: Neo Drag
+- Fonts: Inter from Fontsource
+- Date Handling: date-fns
+- PWA: Vite PWA Plugin
+- Image Processing: Vite Imagetools
+- CSS Processing: Lightning CSS
+
+## Key Features
+- Authentic macOS Experience: Pixel-perfect recreation of macOS Big Sur/Monterey interface
+- Interactive Desktop: Functional desktop with folder management and window operations
+- Responsive Design: Optimized for desktop, tablet, and mobile devices
+- Lightning Fast: Built with Vite for optimal performance
+- Smooth Animations: Native-feeling spring animations and transitions
+- Modular Apps: Calculator, Calendar, Wallpapers, and Finder applications
+- Portfolio Integration: Work Experience, Projects, and folders on desktop
+- Theme Support: Light and dark mode compatibility
+
+## Applications
+- Calculator: Functional calculator with macOS design
+- Calendar: Interactive calendar application
+- Wallpapers: Dynamic wallpaper selection
+- Finder: File system browser (customizable)
+- Notes: Note-taking application
+- Terminal: Command-line interface simulation
+- PDF Viewer: Document viewing capability
+
+## Desktop Folders
+- Work Experience: Professional journey showcase
+- Projects: Development projects display
+
+## Developer Information
+- Name: Esra Kelleci
+- Role: Frontend Developer
+- Email: esrakellecii@gmail.com
+- Phone: +90 538 914 74 50
+- Location: İstanbul, Türkiye
+- Medium: medium.com/@esrakelleci
+- GitHub: https://github.com/esrakllci
+- LinkedIn: https://www.linkedin.com/in/esra-kellecii/
+
+## Professional Experience
+
+### Ziyarem Yazılım Elektronik Ticaret A.Ş. - Frontend Developer
+**May 2023 – Present | İstanbul, Türkiye**
+- Developed management, sales, and company panels, along with the website's front end for a B2B startup
+- Built responsive and user-friendly interfaces using Svelte, React, Next.js, TypeScript, and Tailwind
+- Contributed to all project stages from design to deployment, integrating RESTful APIs
+- Optimized performance and debugged issues while collaborating with cross-functional teams
+- Projects: firma.dahaiyiyim.com, magaza.dahaiyiyim.com, panel.dahaiyiyim.com, dahaiyiyim.com,toptaniyiyim.com
+
+### Demirtaş Sistem - Frontend Developer
+**May 2022 – May 2023 | İstanbul, Türkiye**
+- Started as a software intern and continued as a Frontend Developer
+- Participated in various web projects using React.js and Next.js
+- Developed user-friendly and performance-oriented interfaces
+- Provided technical support for customer requests and worked on database management systems
+- Projects: academy.asinbc.com, avsedanurdemir.com
+
+## Education
+- 2023-2027: Anadolu University, Management Information Systems
+- 2020-2022: Atatürk University, Computer Programming
+- 2011-2015: Gultepe Anatolian Technical High School, Information Technologies, İstanbul
+
+## Technical Skills
+- Frontend: HTML, CSS, JavaScript, TypeScript
+- Frameworks & Libraries: React.js, Next.js, Svelte, SvelteKit
+- Styling: Tailwind CSS, Bootstrap, MUI, SASS, LESS
+- APIs & Tools: REST API, Postman
+- Design: Figma, UI & UX Design
+
+## Project Structure
+```
+src/
+├── components/          # Svelte components
+│   ├── Desktop/        # Desktop environment
+│   ├── Dock/           # Application dock
+│   ├── TopBar/         # Menu bar
+│   ├── apps/           # Individual applications
+│   └── SVG/            # Icon components
+├── configs/            # Configuration files
+├── helpers/            # Utility functions
+├── state/              # State management
+└── css/                # Global styles
+```
+
+## SEO Information
+- Primary URL: https://esrakelleci.vercel.app
+- Sitemap: https://esrakelleci.vercel.app/sitemap.xml
+- Robots: https://esrakelleci.vercel.app/robots.txt
+- Language: English
+- Theme: macOS Desktop Simulator
+- Target Audience: Potential employers, clients, and developers
+
+## Repository
+- GitHub: https://github.com/esrakelleci/Portfolio
+- License: MIT
+- Package Manager: PNPM
+
+## Development Commands
+- Install: pnpm install
+- Dev: pnpm dev
+- Build: pnpm build
+- Preview: pnpm serve
+- Type Check: pnpm check
+
+This project demonstrates advanced frontend development skills, attention to detail in UI/UX design, and the ability to create complex interactive applications that closely mimic native desktop experiences.

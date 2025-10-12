@@ -1,0 +1,10 @@
+# Esra Kelleci - Frontend Developer Portfolio
+# https://www.robotstxt.org/robotstxt.html
+
+User-agent: *
+Allow: /
+Disallow: /sounds/
+Disallow: /cursors/
+
+# Sitemap
+
